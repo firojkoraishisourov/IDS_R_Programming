@@ -1,5 +1,6 @@
 
 
+#import dataset
 
 setwd("D:/Semester-10/Introduction to Data Science/FINAL_LabExam")
 
@@ -10,6 +11,7 @@ dim(df)
 
 
 
+#Pearson's correlation
 
 numeric_data <- df[, c("math score", "reading score", "writing score")]
 
@@ -24,6 +26,7 @@ cor.test(df$`reading score`, df$`writing score`, method = "pearson")
 
 
 
+#ANOVA 
 
 math_score <- df$`math score`
 
@@ -49,6 +52,7 @@ TukeyHSD(anova_result2)
 
 
 
+#Chi-squared
 
 table_data <- table(df$gender, df$`test preparation course`)
 
@@ -72,6 +76,7 @@ chisq.test(table_data2)$expected
 
 
 
+#Mutual-Information
 # install.packages("infotheo")
 
 library(infotheo)
